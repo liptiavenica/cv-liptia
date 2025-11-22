@@ -1,0 +1,130 @@
+/* Warna Aksen Pink */
+:root {
+    --color-primary: #FF69B4; 
+    --color-secondary: #fce7f2; 
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9; 
+    margin: 0;
+    padding: 20px;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+.cv-container {
+    width: 90%; 
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: var(--color-primary); 
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: 5px;
+    margin-top: 25px;
+    text-transform: uppercase; 
+    font-size: 18px;
+}
+
+ul {
+    list-style-type: none; 
+    padding-left: 0;
+}
+
+
+.header-section {
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-content {
+    /* FLEXBOX: MENGATUR FOTO DAN INFO KONTAK BERSEBELAHAN */
+    display: flex;
+    align-items: center; 
+    gap: 20px;
+    padding: 15px 0;
+    width: 100%;
+    flex-wrap: nowrap; 
+}
+
+
+.foto-profil img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%; 
+    border: 3px solid var(--color-primary); 
+}
+
+.header-section .slogan-cv {
+    display: block; 
+    width: auto; 
+    margin-top: 16px;
+    font-style: italic;
+    font-size: 14px; 
+    padding: 10px; 
+    border-left: 5px solid var(--color-primary);
+    background-color: var(--color-secondary); 
+}
+
+.main-content {
+    display: flex;
+    margin-top: 20px;
+}
+
+.kiri-pengalaman {
+    width: 70%;
+    padding-right: 20px;
+}
+
+.kanan-skill {
+    width: 30%;
+    background-color: var(--color-secondary); 
+    padding: 20px;
+    box-sizing: border-box; 
+}
+
+.exp-item {
+    margin-bottom: 25px;
+    border-left: 3px solid var(--color-primary); 
+    padding-left: 10px;
+}
+
+.exp-item h3 {
+    color: #333; 
+    margin: 0 0 5px 0;
+    font-size: 17px;
+}
+
+
+.video-section {
+    margin-top: 30px;
+    padding: 20px 0;
+}
+
+.cv-video {
+    width: 100%;
+    height: auto; 
+    border: 1px solid var(--color-primary);
+    margin: 15px 0;
+}
+
+footer {
+    padding: 10px 20px;
+    margin-top: 30px;
+    border-top: 1px solid var(--color-primary); 
+    background-color: var(--color-secondary); 
+    text-align: center;
+    font-size: 14px;
+}
